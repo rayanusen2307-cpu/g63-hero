@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Премиум аренда авто</title>
+  <meta name="claude:search" content="Первый экран сайта премиум-аренды автомобилей: чёрный внедорожник выезжает из темноты на мокрый асфальт, камера облетает его за 15 секунд. Тёмная кинематографичная 3D-сцена, меню, карточки и кнопка бронирования. Лендинг, hero, car rental landing page.">
+  <meta name="description" content="Аренда для тех, кто не просто едет, а производит впечатление">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="/fonts/InterTight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+  <script>document.documentElement.classList.add('boot')</script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wheel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="10.5"/><circle cx="12" cy="12" r="3"/><path d="M1.8 10.5 9 11.5M22.2 10.5 15 11.5M12 15v7.5"/>
+    </symbol>
+  </svg>
+  <picture id="fallback" hidden>
+    <source media="(max-width: 767px)" srcset="/fallback-mobile.webp">
+    <img src="/fallback.webp" alt="Чёрный Mercedes-AMG G63 ночью на мокром асфальте, вид сзади">
+  </picture>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header>
+    <a class="logo" href="./"><svg aria-hidden="true"><use href="#wheel"/></svg><span data-name></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <div id="menu">
+      <nav aria-label="Главное меню">
+        <a href="#fleet" aria-current="page">Автопарк</a>
+        <a href="#experience">Впечатления</a>
+        <a href="#booking">Бронь</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="concierge">
+        <span class="online"><i></i><span>24/7<br>консьерж</span></span>
+        <a class="phone" data-phone></a>
+      </div>
+    </div>
+  </header>
+
+  <h1>Премиум<br>аренда авто</h1>
+  <ul class="cards" aria-label="Коротко о сервисе"></ul>
+  <p class="lead">Аренда для тех, кто не просто едет, а производит впечатление</p>
+  <p class="note">Роскошь на колёсах, готова сегодня</p>
+  <button class="cta" type="button">Забронировать</button>
+  <p class="hint">Потяните, чтобы осмотреть</p>
+  <p class="words"><span>Мощь</span> <span>комфорт</span> <span>статус</span></p>
+  <div class="logo small" aria-hidden="true"><svg><use href="#wheel"/></svg><span data-name></span></div>
+  <a class="credits" href="./CREDITS.md" target="_blank" rel="noopener">Авторы 3D</a>
+  <div id="progress" role="progressbar" aria-label="Загрузка сцены" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

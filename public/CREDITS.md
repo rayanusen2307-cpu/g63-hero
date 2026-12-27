@@ -10,7 +10,8 @@
 - Clean Asphalt, https://polyhaven.com/a/clean_asphalt (CC0)
 - Studio Small 09, https://polyhaven.com/a/studio_small_09 (CC0)
 
-## Шрифт
+## Шрифты
+- Unbounded, The Unbounded Project Authors, SIL Open Font License 1.1, текст в /fonts/OFL-Unbounded.txt
 - Inter Tight, The Inter Project Authors, SIL Open Font License 1.1, текст в /fonts/OFL.txt
 
 Mercedes-Benz, AMG и G-Class являются товарными знаками Mercedes-Benz Group AG. Сайт с ней не связан.

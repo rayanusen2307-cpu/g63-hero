@@ -1,5 +1,7 @@
 @font-face { font-family: 'Inter Tight'; src: url('/fonts/InterTight-cyrillic.woff2') format('woff2'); font-weight: 400 500; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
 @font-face { font-family: 'Inter Tight'; src: url('/fonts/InterTight-latin.woff2') format('woff2'); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: Unbounded; src: url('/fonts/Unbounded-cyrillic.woff2') format('woff2'); font-weight: 300 400; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Unbounded; src: url('/fonts/Unbounded-latin.woff2') format('woff2'); font-weight: 300 400; font-display: swap; }
 
 :root { --bg: #050505; --muted: #8a8a8a; --tiny: clamp(11px, .8vw, 17px); --small: clamp(12px, .95vw, 20px); }
 * { box-sizing: border-box; margin: 0; }
@@ -10,11 +12,12 @@ body { position: fixed; inset: 0; color: #fff; font: 400 var(--small)/1.25 'Inte
 .boot body > :not(canvas) { visibility: hidden; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; border: 0; cursor: pointer; }
+h1, .logo, .cards b, .cta, .words { font-family: Unbounded, 'Inter Tight', sans-serif; }
 :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 #scene, #fallback img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 [hidden] { display: none !important; }
 
-.logo { position: absolute; left: 10%; top: 11%; translate: 0 -50%; display: flex; align-items: center; gap: .5em; font-size: var(--tiny); font-weight: 500; line-height: 1.1; white-space: pre-line; }
+.logo { position: absolute; left: 10%; top: 11%; translate: 0 -50%; display: flex; align-items: center; gap: .5em; font-size: var(--tiny); font-weight: 400; line-height: 1.1; white-space: pre-line; }
 .logo svg { width: 1.9em; height: 1.9em; }
 .logo.small { left: 79%; top: auto; bottom: 9%; translate: none; color: var(--muted); }
 
@@ -31,12 +34,12 @@ nav a:hover, nav a[aria-current] { color: #fff; }
 .cards { list-style: none; padding: 0; }
 .cards li { position: absolute; left: 3.5%; width: 12.5%; height: 16%; padding: .9em; display: flex; flex-direction: column; justify-content: flex-end; background: rgba(255,255,255,.10); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-radius: 10px; font-size: var(--small); }
 .cards li:nth-child(1) { top: 26%; } .cards li:nth-child(2) { top: 43%; } .cards li:nth-child(3) { top: 60%; }
-.cards b { font-weight: 400; font-size: 1.35em; }
+.cards b { font-weight: 300; font-size: 1.25em; }
 
 .lead { position: absolute; left: 18.5%; top: 45%; width: 9%; padding-right: 2.6%; font-size: var(--tiny); }
 .note { position: absolute; right: 5.5%; top: 30%; width: 8.5em; font-size: var(--tiny); text-align: right; }
-h1 { position: absolute; left: 69%; top: 47%; font-size: 5.2vw; font-weight: 400; line-height: 1.08; letter-spacing: -.045em; white-space: nowrap; mix-blend-mode: difference; pointer-events: none; }
-.cta { position: absolute; left: 38.5vw; top: 75%; width: 23vw; height: 8vw; border-radius: 99px; background: #fff; color: #000; font-size: clamp(15px, 1.15vw, 24px); font-weight: 500; transition: scale .2s; }
+h1 { position: absolute; left: 69%; top: 47%; font-size: 3.55vw; font-weight: 300; line-height: 1.12; letter-spacing: -.04em; white-space: nowrap; mix-blend-mode: difference; pointer-events: none; }
+.cta { position: absolute; left: 38.5vw; top: 75%; width: 23vw; height: 8vw; border-radius: 99px; background: #fff; color: #000; font-size: clamp(14px, 1.05vw, 22px); font-weight: 400; transition: scale .2s; }
 .cta:hover { scale: 1.03; } .cta:active { scale: .98; }
 .words { position: absolute; left: 4.5%; bottom: 9%; display: flex; gap: 2.2em; font-size: var(--tiny); letter-spacing: .12em; }
 .hint { position: absolute; left: 0; right: 0; bottom: 3.4%; text-align: center; font-size: var(--tiny); color: #a0a0a0; pointer-events: none; opacity: 0; transition: opacity .8s; }
@@ -60,7 +63,7 @@ h1 { position: absolute; left: 69%; top: 47%; font-size: 5.2vw; font-weight: 400
   nav a { font-size: 20px; padding: 10px 0; }
   .concierge { height: 56px; }
   h1, .lead, .cta, .cards { position: relative; left: auto; top: auto; width: auto; }
-  h1 { font-size: 13vw; mix-blend-mode: normal; }
+  h1 { font-size: 12.2vw; mix-blend-mode: normal; }
   .lead { max-width: 34ch; padding: 0; }
   .cta { height: 58px; flex: none; font-size: 16px; }
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
